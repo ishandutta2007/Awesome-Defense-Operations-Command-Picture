@@ -42,65 +42,18 @@ Contributions welcome! Open a PR to add/update entries. Keep descriptions factua
 
 ## SaaS/Hosted Platforms
 
-
-
-- **[Palantir Common Operating Picture (Gotham & Gaia)](https://palantir.com)**  
-
-  Mission-critical defense operating picture fusing satellite imagery, drone feeds, SIGINT, ground forces, and logistics into a collaborative, real-time geospatial command canvas.
-
-
-
-- **[Anduril Lattice OS](https://anduril.com)**  
-
-  AI-powered autonomous command-and-control platform delivering a unified 3D Common Operating Picture across distributed sensors, radar, counter-UAS, and unmanned vehicles.
-
-
-
-- **[Esri ArcGIS Mission & Defense Solutions](https://esri.com)**  
-
-  Enterprise geospatial situational awareness suite providing real-time tactical map sharing, blue-force tracking, 3D terrain viewsheds, and MIL-STD-2525 symbology for command centers.
-
-
-
-- **[Hexagon Geospatial (Luciad & M.App Enterprise)](https://hexagon.com)**  
-
-  High-performance defense C4ISR visualization and geospatial analytics platform powering real-time 2D/3D Common Operating Pictures, radar track fusion, and airspace management.
-
-
-
-- **[Saab TactiCall & 9LV C4I](https://saab.com)**  
-
-  Integrated tactical communications and command-and-control software connecting multi-domain radio, voice, data links, and situational awareness displays across joint forces.
-
-
-
-- **[L3Harris Tactical C4ISR & Battle Management Systems](https://l3harris.com)**  
-
-  Resilient battlefield command-and-control software integrating tactical data links, EO/IR sensor feeds, and encrypted communications into a unified operational picture.
-
-
-
-- **[Northrop Grumman IBCS & C4ISR Battle Management](https://northropgrumman.com)**  
-
-  Integrated air and missile defense battle command system fusing disparate radar and weapon sensors into a single fire-control-quality Common Operating Picture.
-
-
-
-- **[Raytheon (RTX) Command & Control Solutions](https://rtx.com)**  
-
-  Multi-domain battle management, airspace surveillance, and intelligence fusion software engineered for joint and coalition defense operations.
-
-
-
-- **[BAE Systems SitaWare & Digital Battlespace](https://baesystems.com)**  
-
-  Command, control, communications, and intelligence (C4I) software suite delivering shared tactical situational awareness, blue-force tracking, and mission execution across dismounted and vehicle platforms.
-
-
-
-- **[Thales TACTICOS & C4ISR Systems](https://thalesgroup.com)**  
-
-  Naval and joint combat management and situational awareness software integrating multi-sensor tracking, tactical data links (Link 11/16/22), and threat evaluation.
+| Platform | Description | Starting Price | Free Tier / Trial Limits | Company Size (Annual Revenue) |
+| :--- | :--- | :--- | :--- | :--- |
+| **[Raytheon (RTX) Command & Control Solutions](https://rtx.com)** | Multi-domain battle management, airspace surveillance, and intelligence fusion software engineered for joint and coalition defense operations. | Multi-million-dollar DoD/FMS contracts (no public off-the-shelf pricing). | No public free trial; evaluated via government-funded RDT&E and defense tenders. | ~$88.6B (FY 2025) |
+| **[Northrop Grumman IBCS & C4ISR Battle Management](https://northropgrumman.com)** | Integrated air and missile defense battle command system fusing disparate radar and weapon sensors into a single fire-control-quality Common Operating Picture. | Multi-million-dollar DoD/FMS hybrid contracts (e.g., $21M+ prototype / $1.38B production baseline). | No public free trial; evaluated via government-funded Limited User Tests (LUT) and range flight tests. | ~$42.0B (FY 2025) |
+| **[BAE Systems SitaWare & Digital Battlespace](https://baesystems.com)** | Command, control, communications, and intelligence (C4I) software suite delivering shared tactical situational awareness, blue-force tracking, and mission execution across dismounted and vehicle platforms. | Custom defense procurement / COTS enterprise licensing (no public retail pricing). | No public free trial; evaluated via direct defense procurement and government-to-government testing. | ~£28.3B / ~$36.0B (FY 2025) |
+| **[Thales TACTICOS & C4ISR Systems](https://thalesgroup.com)** | Naval and joint combat management and situational awareness software integrating multi-sensor tracking, tactical data links (Link 11/16/22), and threat evaluation. | Tens of millions of dollars per ship-set/modernization contract (no public retail pricing). | No public free trial; evaluated via sovereign navy procurement and formal defense contracting. | ~€22.1B / ~$24.0B (FY 2025) |
+| **[L3Harris Tactical C4ISR & Battle Management Systems](https://l3harris.com)** | Resilient battlefield command-and-control software integrating tactical data links, EO/IR sensor feeds, and encrypted communications into a unified operational picture. | Custom FAR/IDIQ/FMS government contracts (no public retail pricing). | No public free trial; evaluated via government prototyping and operational testing phases. | ~$21.9B (FY 2025) |
+| **[Saab TactiCall & 9LV C4I](https://saab.com)** | Integrated tactical communications and command-and-control software connecting multi-domain radio, voice, data links, and situational awareness displays across joint forces. | Custom defense contracts (e.g., ~SEK 4.5B / ~$420M multi-system naval CMS contracts). | No public free trial; evaluated via government-to-government procurement and controlled PoC demos. | ~SEK 79.15B / ~$8.1B (FY 2025) |
+| **[Hexagon Geospatial (Luciad & M.App Enterprise)](https://hexagon.com)** | High-performance defense C4ISR visualization and geospatial analytics platform powering real-time 2D/3D Common Operating Pictures, radar track fusion, and airspace management. | Quote-based enterprise & developer licensing (no public flat-rate pricing). | No self-serve free trial; guided technical PoCs and evaluations available via sales/partner portals. | ~€5.4B / ~$6.1B (FY 2025) |
+| **[Palantir Common Operating Picture (Gotham & Gaia)](https://palantir.com)** | Mission-critical defense operating picture fusing satellite imagery, drone feeds, SIGINT, ground forces, and logistics into a collaborative, real-time geospatial command canvas. | Multi-year enterprise / server-core & compute-second licenses (typically tens/hundreds of thousands of dollars+). | No self-serve free trial; nominal-cost pilot/bootcamp PoCs (e.g., £1 G-Cloud trial terms) arranged via sales. | ~$4.48B (FY 2025) |
+| **[Anduril Lattice OS](https://anduril.com)** | AI-powered autonomous command-and-control platform delivering a unified 3D Common Operating Picture across distributed sensors, radar, counter-UAS, and unmanned vehicles. | Custom task-order & enterprise defense contracts (no public off-the-shelf pricing). | No public free trial; controlled Lattice SDK developer sandbox with sample data available by application. | ~$2.2B (2025) |
+| **[Esri ArcGIS Mission & Defense Solutions](https://esri.com)** | Enterprise geospatial situational awareness suite providing real-time tactical map sharing, blue-force tracking, 3D terrain viewsheds, and MIL-STD-2525 symbology for command centers. | Starts at $100/year (Personal/Student); commercial/professional tiers start at hundreds to thousands of dollars/user/year. | 21-day free trial (requires business/gov email) including Creator/Mobile Worker/Viewer seats and 400 service credits. | ~$1.1B+ (Private) |
 
 
 
