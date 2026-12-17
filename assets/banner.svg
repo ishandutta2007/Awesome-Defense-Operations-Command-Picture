@@ -1,0 +1,91 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 320" width="1200" height="320" role="img" aria-label="Awesome Defense Operations Command Picture Banner">
+  <defs>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#070d17" />
+      <stop offset="50%" stop-color="#0b172a" />
+      <stop offset="100%" stop-color="#081220" />
+    </linearGradient>
+
+    <radialGradient id="radarGlow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#00e5ff" stop-opacity="0.22" />
+      <stop offset="70%" stop-color="#00e5ff" stop-opacity="0.06" />
+      <stop offset="100%" stop-color="#00e5ff" stop-opacity="0" />
+    </radialGradient>
+
+    <linearGradient id="sweepGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#00e5ff" stop-opacity="0" />
+      <stop offset="100%" stop-color="#00e5ff" stop-opacity="0.35" />
+    </linearGradient>
+
+    <pattern id="tacticalGrid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M 40 0 L 0 0 0 40" fill="none" stroke="#1e3a5f" stroke-width="0.6" stroke-opacity="0.45" />
+    </pattern>
+
+    <filter id="glow" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="3" result="blur" />
+      <feMerge>
+        <feMergeNode in="blur" />
+        <feMergeNode in="SourceGraphic" />
+      </feMerge>
+    </filter>
+  </defs>
+
+  <!-- Background -->
+  <rect width="1200" height="320" fill="url(#bgGrad)" rx="14" />
+  <rect width="1200" height="320" fill="url(#tacticalGrid)" rx="14" />
+
+  <!-- Animated Radar & Tactical Nodes (Background Layer) -->
+  <g transform="translate(960, 160)" opacity="0.85">
+    <circle r="130" fill="url(#radarGlow)" />
+    <circle r="120" fill="none" stroke="#00e5ff" stroke-width="1" stroke-opacity="0.25" />
+    <circle r="85" fill="none" stroke="#00e5ff" stroke-width="1" stroke-opacity="0.2" stroke-dasharray="4 4" />
+    <circle r="50" fill="none" stroke="#00e5ff" stroke-width="1" stroke-opacity="0.2" />
+    <line x1="-130" y1="0" x2="130" y2="0" stroke="#00e5ff" stroke-width="0.8" stroke-opacity="0.2" />
+    <line x1="0" y1="-130" x2="0" y2="130" stroke="#00e5ff" stroke-width="0.8" stroke-opacity="0.2" />
+
+    <!-- Rotating Radar Sweep -->
+    <g>
+      <path d="M 0 0 L 120 0 A 120 120 0 0 0 85 -85 Z" fill="url(#sweepGrad)" />
+      <line x1="0" y1="0" x2="120" y2="0" stroke="#00e5ff" stroke-width="1.5" stroke-opacity="0.7" />
+      <animateTransform attributeName="transform" type="rotate" from="0 0 0" to="360 0 0" dur="6s" repeatCount="indefinite" />
+    </g>
+
+    <!-- Pulsing Tactical Blips -->
+    <circle cx="48" cy="-36" r="4" fill="#38bdf8" filter="url(#glow)">
+      <animate attributeName="opacity" values="0.3;1;0.3" dur="2.4s" repeatCount="indefinite" />
+    </circle>
+    <circle cx="-62" cy="42" r="4" fill="#34d399" filter="url(#glow)">
+      <animate attributeName="opacity" values="0.2;1;0.2" dur="3.1s" repeatCount="indefinite" />
+    </circle>
+    <circle cx="22" cy="74" r="3.5" fill="#fbbf24" filter="url(#glow)">
+      <animate attributeName="opacity" values="0.3;1;0.3" dur="1.9s" repeatCount="indefinite" />
+    </circle>
+  </g>
+
+  <!-- Subtle Left Telemetry Pulse -->
+  <g transform="translate(80, 250)" opacity="0.45">
+    <polyline points="0,20 35,20 48,4 60,34 72,12 85,20 150,20" fill="none" stroke="#00e5ff" stroke-width="1.5">
+      <animate attributeName="stroke-opacity" values="0.3;0.9;0.3" dur="3s" repeatCount="indefinite" />
+    </polyline>
+  </g>
+
+  <!-- Foreground Title & Subtitle (Always on top, never occluded) -->
+  <g>
+    <rect x="52" y="64" width="760" height="192" rx="12" fill="#070d17" fill-opacity="0.72" stroke="#1e3a5f" stroke-width="1" />
+
+    <text x="80" y="114" fill="#38bdf8" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="14" font-weight="700" letter-spacing="2.5">
+      C4ISR • COMMON OPERATING PICTURE • TACTICAL SITUATIONAL AWARENESS
+    </text>
+
+    <text x="80" y="158" fill="#f8fafc" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="34" font-weight="800">
+      Awesome Defense Operations
+    </text>
+    <text x="80" y="198" fill="#e2e8f0" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="34" font-weight="800">
+      Command Picture
+    </text>
+
+    <text x="80" y="232" fill="#94a3b8" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="15" font-weight="500">
+      Curated SaaS Platforms &amp; Open-Source Geospatial, MIL-STD-2525, CoT &amp; Sensor Fusion Ecosystem
+    </text>
+  </g>
+</svg>
