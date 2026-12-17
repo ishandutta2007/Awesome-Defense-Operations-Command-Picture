@@ -68,81 +68,81 @@ The sector is **moderately concentrated at the prime contractor tier**—where m
 
 ## 🛠️ Open-Source GitHub Projects
 
-Sorted by GitHub stars (descending):
+Sorted by GitHub_Stars (descending):
 
-- **[Grafana (with Geomap & Live Streaming)](https://github.com/grafana/grafana)** [![GitHub stars](https://img.shields.io/github/stars/grafana/grafana?style=social&color=white)](https://github.com/grafana/grafana/stargazers)  
+- **[Grafana (with Geomap & Live Streaming)](https://github.com/grafana/grafana)** [![GitHub_Stars](https://img.shields.io/github/stars/grafana/grafana?style=social&color=white)](https://github.com/grafana/grafana/stargazers)  
   Open-source operational observability dashboard featuring built-in Geomap panels for visualizing live sensor health, telemetry metrics, and geospatial alerts.
 
-- **[Leaflet](https://github.com/Leaflet/Leaflet)** [![GitHub stars](https://img.shields.io/github/stars/Leaflet/Leaflet?style=social&color=white)](https://github.com/Leaflet/Leaflet/stargazers)  
+- **[Leaflet](https://github.com/Leaflet/Leaflet)** [![GitHub_Stars](https://img.shields.io/github/stars/Leaflet/Leaflet?style=social&color=white)](https://github.com/Leaflet/Leaflet/stargazers)  
   Lightweight, mobile-friendly open-source 2D web mapping library widely used for rapid tactical overlays, offline tile layers, and custom COP web clients.
 
-- **[Apache Kafka](https://github.com/apache/kafka)** [![GitHub stars](https://img.shields.io/github/stars/apache/kafka?style=social&color=white)](https://github.com/apache/kafka/stargazers)  
+- **[Apache Kafka](https://github.com/apache/kafka)** [![GitHub_Stars](https://img.shields.io/github/stars/apache/kafka?style=social&color=white)](https://github.com/apache/kafka/stargazers)  
   High-throughput distributed event streaming platform used to ingest and fan out millions of Cursor-on-Target (CoT), AIS, ADS-B, and sensor events to command displays.
 
-- **[CesiumJS](https://github.com/CesiumGS/cesium)** [![GitHub stars](https://img.shields.io/github/stars/CesiumGS/cesium?style=social&color=white)](https://github.com/CesiumGS/cesium/stargazers)  
+- **[CesiumJS](https://github.com/CesiumGS/cesium)** [![GitHub_Stars](https://img.shields.io/github/stars/CesiumGS/cesium?style=social&color=white)](https://github.com/CesiumGS/cesium/stargazers)  
   Flagship open-source 3D geospatial globe and 2D map engine widely used in defense Command Pictures to render 3D terrain, satellite orbits, radar domes, and time-dynamic tracks.
 
-- **[QGIS](https://github.com/qgis/QGIS)** [![GitHub stars](https://img.shields.io/github/stars/qgis/QGIS?style=social&color=white)](https://github.com/qgis/QGIS/stargazers)  
+- **[QGIS](https://github.com/qgis/QGIS)** [![GitHub_Stars](https://img.shields.io/github/stars/qgis/QGIS?style=social&color=white)](https://github.com/qgis/QGIS/stargazers)  
   Leading open-source Geographic Information System (GIS) for command center geospatial intelligence, elevation terrain analysis, offline tactical charting, and MIL-STD map production.
 
-- **[Deck.gl](https://github.com/visgl/deck.gl)** [![GitHub stars](https://img.shields.io/github/stars/visgl/deck.gl?style=social&color=white)](https://github.com/visgl/deck.gl/stargazers)  
+- **[Deck.gl](https://github.com/visgl/deck.gl)** [![GitHub_Stars](https://img.shields.io/github/stars/visgl/deck.gl?style=social&color=white)](https://github.com/visgl/deck.gl/stargazers)  
   GPU-powered open-source WebGL2/WebGPU data visualization framework capable of rendering millions of real-time telemetry tracks, radar sweeps, and geospatial layers at 60 FPS.
 
-- **[OpenMCT (NASA)](https://github.com/nasa/openmct)** [![GitHub stars](https://img.shields.io/github/stars/nasa/openmct?style=social&color=white)](https://github.com/nasa/openmct/stargazers)  
+- **[OpenMCT (NASA)](https://github.com/nasa/openmct)** [![GitHub_Stars](https://img.shields.io/github/stars/nasa/openmct?style=social&color=white)](https://github.com/nasa/openmct/stargazers)  
   Next-generation open-source mission control and telemetry visualization framework developed by NASA for real-time spacecraft and autonomous asset operations.
 
-- **[OpenLayers](https://github.com/openlayers/openlayers)** [![GitHub stars](https://img.shields.io/github/stars/openlayers/openlayers?style=social&color=white)](https://github.com/openlayers/openlayers/stargazers)  
+- **[OpenLayers](https://github.com/openlayers/openlayers)** [![GitHub_Stars](https://img.shields.io/github/stars/openlayers/openlayers?style=social&color=white)](https://github.com/openlayers/openlayers/stargazers)  
   High-performance open-source web mapping library supporting military projections, WMTS/WMS/Vector tiles, real-time track rendering, and seamless integration with `milsymbol`.
 
-- **[MapLibre GL JS](https://github.com/maplibre/maplibre-gl-js)** [![GitHub stars](https://img.shields.io/github/stars/maplibre/maplibre-gl-js?style=social&color=white)](https://github.com/maplibre/maplibre-gl-js/stargazers)  
+- **[MapLibre GL JS](https://github.com/maplibre/maplibre-gl-js)** [![GitHub_Stars](https://img.shields.io/github/stars/maplibre/maplibre-gl-js?style=social&color=white)](https://github.com/maplibre/maplibre-gl-js/stargazers)  
   Open-source WebGL/GPU-accelerated vector map rendering library ideal for smooth, high-frame-rate 2D/2.5D tactical command displays in air-gapped environments.
 
-- **[Kepler.gl](https://github.com/keplergl/kepler.gl)** [![GitHub stars](https://img.shields.io/github/stars/keplergl/kepler.gl?style=social&color=white)](https://github.com/keplergl/kepler.gl/stargazers)  
+- **[Kepler.gl](https://github.com/keplergl/kepler.gl)** [![GitHub_Stars](https://img.shields.io/github/stars/keplergl/kepler.gl?style=social&color=white)](https://github.com/keplergl/kepler.gl/stargazers)  
   High-performance open-source geospatial analytics workspace for visualizing large-scale movement trajectories, AIS maritime tracks, ADS-B flights, and regional incident heatmaps.
 
-- **[Traccar](https://github.com/traccar/traccar)** [![GitHub stars](https://img.shields.io/github/stars/traccar/traccar?style=social&color=white)](https://github.com/traccar/traccar/stargazers)  
+- **[Traccar](https://github.com/traccar/traccar)** [![GitHub_Stars](https://img.shields.io/github/stars/traccar/traccar?style=social&color=white)](https://github.com/traccar/traccar/stargazers)  
   Open-source GPS tracking and fleet situational awareness platform supporting over 200 tracking protocols, live map displays, geofencing, and real-time telemetry alerts.
 
-- **[Apache NiFi](https://github.com/apache/nifi)** [![GitHub stars](https://img.shields.io/github/stars/apache/nifi?style=social&color=white)](https://github.com/apache/nifi/stargazers)  
+- **[Apache NiFi](https://github.com/apache/nifi)** [![GitHub_Stars](https://img.shields.io/github/stars/apache/nifi?style=social&color=white)](https://github.com/apache/nifi/stargazers)  
   Battle-tested open-source data ingestion, protocol mediation, and provenance engine originally built by the NSA for routing multi-domain sensor feeds into Command Pictures.
 
-- **[QGroundControl](https://github.com/mavlink/qgroundcontrol)** [![GitHub stars](https://img.shields.io/github/stars/mavlink/qgroundcontrol?style=social&color=white)](https://github.com/mavlink/qgroundcontrol/stargazers)  
+- **[QGroundControl](https://github.com/mavlink/qgroundcontrol)** [![GitHub_Stars](https://img.shields.io/github/stars/mavlink/qgroundcontrol?style=social&color=white)](https://github.com/mavlink/qgroundcontrol/stargazers)  
   Open-source Ground Control Station (GCS) and tactical drone command interface displaying live UAV telemetry, gimbal video streams, geofences, and multi-vehicle mission status.
 
-- **[GeoServer](https://github.com/geoserver/geoserver)** [![GitHub stars](https://img.shields.io/github/stars/geoserver/geoserver?style=social&color=white)](https://github.com/geoserver/geoserver/stargazers)  
+- **[GeoServer](https://github.com/geoserver/geoserver)** [![GitHub_Stars](https://img.shields.io/github/stars/geoserver/geoserver?style=social&color=white)](https://github.com/geoserver/geoserver/stargazers)  
   Industry-standard open-source geospatial server implementing OGC standards (WMS, WFS, WCS, WMTS) to serve satellite imagery, terrain elevation, and tactical layers to COP clients.
 
-- **[Martin (PostGIS Vector Tile Server)](https://github.com/maplibre/martin)** [![GitHub stars](https://img.shields.io/github/stars/maplibre/martin?style=social&color=white)](https://github.com/maplibre/martin/stargazers)  
+- **[Martin (PostGIS Vector Tile Server)](https://github.com/maplibre/martin)** [![GitHub_Stars](https://img.shields.io/github/stars/maplibre/martin?style=social&color=white)](https://github.com/maplibre/martin/stargazers)  
   Blazing-fast open-source tile server written in Rust that streams live vector tiles directly from PostGIS databases for real-time tactical map updates.
 
-- **[Tileserver-GL](https://github.com/maptiler/tileserver-gl)** [![GitHub stars](https://img.shields.io/github/stars/maptiler/tileserver-gl?style=social&color=white)](https://github.com/maptiler/tileserver-gl/stargazers)  
+- **[Tileserver-GL](https://github.com/maptiler/tileserver-gl)** [![GitHub_Stars](https://img.shields.io/github/stars/maptiler/tileserver-gl?style=social&color=white)](https://github.com/maptiler/tileserver-gl/stargazers)  
   Self-hosted open-source vector and raster map tile server essential for serving offline street, satellite, and terrain maps in air-gapped command posts.
 
-- **[PostGIS](https://github.com/postgis/postgis)** [![GitHub stars](https://img.shields.io/github/stars/postgis/postgis?style=social&color=white)](https://github.com/postgis/postgis/stargazers)  
+- **[PostGIS](https://github.com/postgis/postgis)** [![GitHub_Stars](https://img.shields.io/github/stars/postgis/postgis?style=social&color=white)](https://github.com/postgis/postgis/stargazers)  
   Spatial database extender for PostgreSQL serving as the geospatial backbone for Command Pictures—handling geofence alerts, proximity queries, and real-time track indexing.
 
-- **[OpenCPN](https://github.com/OpenCPN/OpenCPN)** [![GitHub stars](https://img.shields.io/github/stars/OpenCPN/OpenCPN?style=social&color=white)](https://github.com/OpenCPN/OpenCPN/stargazers)  
+- **[OpenCPN](https://github.com/OpenCPN/OpenCPN)** [![GitHub_Stars](https://img.shields.io/github/stars/OpenCPN/OpenCPN?style=social&color=white)](https://github.com/OpenCPN/OpenCPN/stargazers)  
   Popular open-source maritime Common Operating Picture and chart plotter supporting ENC/RNC nautical charts, live AIS vessel overlays, radar plugins, and weather routing.
 
-- **[FreeTAKServer (Team Awareness Kit Ecosystem)](https://github.com/FreeTAKTeam/FreeTakServer)** [![GitHub stars](https://img.shields.io/github/stars/FreeTAKTeam/FreeTakServer?style=social&color=white)](https://github.com/FreeTAKTeam/FreeTakServer/stargazers)  
+- **[FreeTAKServer (Team Awareness Kit Ecosystem)](https://github.com/FreeTAKTeam/FreeTakServer)** [![GitHub_Stars](https://img.shields.io/github/stars/FreeTAKTeam/FreeTakServer?style=social&color=white)](https://github.com/FreeTAKTeam/FreeTakServer/stargazers)  
   Open-source tactical situational awareness server and client ecosystem providing real-time blue-force tracking, geofencing, map markers, and Cursor-on-Target (CoT) synchronization.
 
-- **[milsymbol](https://github.com/spatialillusions/milsymbol)** [![GitHub stars](https://img.shields.io/github/stars/spatialillusions/milsymbol?style=social&color=white)](https://github.com/spatialillusions/milsymbol/stargazers)  
+- **[milsymbol](https://github.com/spatialillusions/milsymbol)** [![GitHub_Stars](https://img.shields.io/github/stars/spatialillusions/milsymbol?style=social&color=white)](https://github.com/spatialillusions/milsymbol/stargazers)  
   Pure JavaScript open-source library for rendering standardized NATO APP-6 and US MIL-STD-2525 military unit, equipment, and tactical graphic symbols on web command maps.
 
-- **[AIS-catcher](https://github.com/jvde-github/AIS-catcher)** [![GitHub stars](https://img.shields.io/github/stars/jvde-github/AIS-catcher?style=social&color=white)](https://github.com/jvde-github/AIS-catcher/stargazers)  
+- **[AIS-catcher](https://github.com/jvde-github/AIS-catcher)** [![GitHub_Stars](https://img.shields.io/github/stars/jvde-github/AIS-catcher?style=social&color=white)](https://github.com/jvde-github/AIS-catcher/stargazers)  
   Multi-platform open-source AIS receiver and decoder for ingesting live maritime vessel positions and telemetry into tactical maritime displays.
 
-- **[Ushahidi Platform](https://github.com/ushahidi/platform)** [![GitHub stars](https://img.shields.io/github/stars/ushahidi/platform?style=social&color=white)](https://github.com/ushahidi/platform/stargazers)  
+- **[Ushahidi Platform](https://github.com/ushahidi/platform)** [![GitHub_Stars](https://img.shields.io/github/stars/ushahidi/platform?style=social&color=white)](https://github.com/ushahidi/platform/stargazers)  
   Open-source crisis mapping, situational awareness, and incident reporting platform used globally for humanitarian assistance, disaster response (HADR), and field coordination.
 
-- **[readsb (ADS-B Decoder)](https://github.com/wiedehopf/readsb)** [![GitHub stars](https://img.shields.io/github/stars/wiedehopf/readsb?style=social&color=white)](https://github.com/wiedehopf/readsb/stargazers)  
+- **[readsb (ADS-B Decoder)](https://github.com/wiedehopf/readsb)** [![GitHub_Stars](https://img.shields.io/github/stars/wiedehopf/readsb?style=social&color=white)](https://github.com/wiedehopf/readsb/stargazers)  
   High-performance open-source Mode-S / ADS-B aircraft tracking decoder providing live local airspace situational awareness feeds for command center maps.
 
-- **[PyTAK (`pytak`)](https://github.com/snstac/pytak)** [![GitHub stars](https://img.shields.io/github/stars/snstac/pytak?style=social&color=white)](https://github.com/snstac/pytak/stargazers)  
+- **[PyTAK (`pytak`)](https://github.com/snstac/pytak)** [![GitHub_Stars](https://img.shields.io/github/stars/snstac/pytak?style=social&color=white)](https://github.com/snstac/pytak/stargazers)  
   Open-source Python library for parsing, generating, and bridging Cursor-on-Target (CoT) tactical situational awareness messages with TAK servers.
 
-- **[Sahana Eden](https://github.com/sahana/eden)** [![GitHub stars](https://img.shields.io/github/stars/sahana/eden?style=social&color=white)](https://github.com/sahana/eden/stargazers)  
+- **[Sahana Eden](https://github.com/sahana/eden)** [![GitHub_Stars](https://img.shields.io/github/stars/sahana/eden?style=social&color=white)](https://github.com/sahana/eden/stargazers)  
   Open-source Emergency Management and Disaster Response Information System providing resource tracking, incident mapping, and multi-agency operational coordination.
 
 ---
